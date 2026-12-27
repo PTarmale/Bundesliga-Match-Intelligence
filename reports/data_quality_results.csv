@@ -1,0 +1,13 @@
+check_name,status,details
+Unique match IDs,PASS,"Rows: 9792, unique IDs: 9792"
+Unique goal IDs,PASS,"Rows: 27983, unique IDs: 27983"
+No missing match scores,PASS,Missing score values: 0
+Non-negative match scores,PASS,Scores must be zero or greater
+Different home and away teams,PASS,Home and away team IDs compared
+No missing team IDs,PASS,Home and away team IDs checked
+Goals reference existing matches,PASS,Every goal must belong to an existing match
+Valid goal minutes,PASS,Goal minutes must be non-negative
+Unique team IDs,PASS,Teams: 55
+Valid match dates,PASS,Match dates checked
+Valid match outcomes,PASS,Outcome labels checked
+Elo ratings available,PASS,Elo records in database: 19584

@@ -1,0 +1,10 @@
+Table Name,Description
+dim_league,Stores Bundesliga league and season information.
+dim_team,"Stores team IDs, names and short names."
+dim_venue,Stores stadium and venue information.
+fact_match,"Stores match dates, teams, scores and match outcomes."
+fact_goal,Stores individual goal events and scoring details.
+elo_rating,Stores historical Elo ratings for home and away teams.
+sim_results,Stores Monte Carlo season simulation results.
+dq_results,Stores data quality validation results.
+etl_run_log,Stores pipeline execution logs.

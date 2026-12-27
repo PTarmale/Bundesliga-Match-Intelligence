@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+sqlalchemy
+psycopg2-binary
+matplotlib
+seaborn
+plotly
+scikit-learn
+streamlit
+python-dotenv
+pytest

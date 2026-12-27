@@ -1,0 +1,10 @@
+table_name,row_count,status
+dim_league,32,AVAILABLE
+dim_team,55,AVAILABLE
+dim_venue,274,AVAILABLE
+fact_match,9792,AVAILABLE
+fact_goal,27983,AVAILABLE
+elo_rating,19584,AVAILABLE
+sim_results,18,AVAILABLE
+dq_results,18,AVAILABLE
+etl_run_log,2,AVAILABLE
