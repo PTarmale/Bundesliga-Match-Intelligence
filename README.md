@@ -1,5 +1,11 @@
 # Bundesliga Match Intelligence
 
+## Project Title: Bundesliga Match Intelligence
+
+Developed an end-to-end football analytics project using OpenLigaDB data covering Bundesliga 1 and Bundesliga 2 across multiple seasons.
+
+Technologies: Python, Pandas, NumPy, PostgreSQL, SQL, Scikit-learn, Elo Rating System, Monte Carlo Simulation, Streamlit and GitHub.
+
 ## Project Overview
 A football analytics project using OpenLigaDB data to study Bundesliga
 match outcomes, team performance, Elo ratings, and season simulations.
@@ -60,6 +66,9 @@ streamlit run dashboard/app.py
 
 ## Run Tests
 python -m pytest tests -v
+
+## GitHub Repository:
+https://github.com/PTarmale/Bundesliga-Match-Intelligence
 
 ## Important
 Do not commit your .env file, passwords, or private credentials.
